@@ -1,5 +1,5 @@
 :datasett: FKB-BygnAnlegg
-:publisert: 2026-12-01
+:publisert: 2026-12-04
 :versjon: 5.2
 :skjemaversjon: 5.2
 :versjon-forrige: 5.1
@@ -7,6 +7,7 @@
 :underversjon: 2027-01-01
 :underversjon-forrige: 2024-07-01
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-bygnanlegg/ede5ffb2-ee2a-44a3-852d-369a14d97f2e
+:reginst-navn: registreringsinstruks-fotogrammetrisk-fkb-bygnanlegg
 :dokumentstatus: 1
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
@@ -15,14 +16,12 @@ include::../felles_prodspek/filhode.adoc[]
 
 === Innledning
 
-FKB-BygnAnlegg er en del av Felles Kartdatabase (FKB). 
-FKB-spesifikasjonen er en serie produktspesifikasjoner for detaljerte basis geodata som samles inn og forvaltes gjennom Geovekst. 
-Generelle beskrivelser for alle FKB-spesifikasjonene er samlet i {fkbGenerellDel-url}[FKB-Generell del].
+{datasett} er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
 
 FKB-BygnAnlegg beskriver bygningsmessige anlegg som ikke er spesifisert i andre fagspesifikke FKB-datasett som FKB-Bygning eller FKB-Veg. 
 Dette inkluderer objekter som murer, gjerder, kaier, moloer, tanker etc. 
 
-Mye av detaljinformasjonen om registrering av de ulike objekttypene i FKB er samlet i egne Fotogrammetriske registreringsinstrukser. 
+Detaljinformasjon om registrering av de ulike objekttypene i {datasett} er samlet i en {reginstr-url}[fotogrammetrisk registreringsinstruks]. 
 
 Denne produktspesifikasjonen er utarbeidet iht. SOSI produktspesifikasjoner – Krav og godkjenning 5.0 <<SOSI-KRAV>>. 
 UML-modellen som ligger til grunn for innhold i diagrammene og dokumentasjon i kap. 5, følger reglene i SOSI Regler for UML-modellering, versjon 5.1 <<SOSI-UML>>. 
@@ -60,7 +59,7 @@ For endringer lenger tilbake i historikken henvises det til endringsloggen for d
 
 * Lagt til den opsjonelle egenskapen høydeOverBakken (HOB) på objekttype Gjerde
 * Fjernet realisering fra Bygnan 4.0 (SOSI del 2) da denne standarden er tilbaketrukket
-* Oppdatert kap. 6 med referanse til Vedlegg B i FKB Generell del
+* Erstattet innholdet i kap.6 om referanserammer med normativ henvisning til FKB Generell del
 
 
 === Normative referanser
