@@ -8,7 +8,7 @@
 :underversjon-forrige: 2024-07-01
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-bygnanlegg/ede5ffb2-ee2a-44a3-852d-369a14d97f2e
 :reginst-navn: registreringsinstruks-fotogrammetrisk-fkb-bygnanlegg
-:dokumentstatus: 1
+:dokumentstatus: 4
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
 
@@ -141,8 +141,8 @@ include::modellRapport.adoc[]
 
 == Referansesystem
 
-Romlige referansesystem for håndteres likt for alle FKB-datasett. 
-Se https://sosi.geonorge.no/Standarder/FKB_generell_del/#_romlige_referansesystem[Vedlegg B i FKB Generell del] for nærmere beskrivelse. 
+Romlige referansesystem håndteres likt for alle FKB-datasett og skal følge FKB Generell del <<FKB>>.
+Se https://sosi.geonorge.no/Standarder/FKB_generell_del/#_romlige_referansesystem[beskrivelse av romlige referansesystemer i FKB Generell del] for nærmere beskrivelse. 
 Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.
 
 <<<
