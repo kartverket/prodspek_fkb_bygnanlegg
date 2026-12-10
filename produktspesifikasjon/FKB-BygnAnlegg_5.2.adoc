@@ -1,5 +1,5 @@
 :datasett: FKB-BygnAnlegg
-:publisert: 2026-12-04
+:publisert: 2026-12-10
 :versjon: 5.2
 :skjemaversjon: 5.2
 :versjon-forrige: 5.1
